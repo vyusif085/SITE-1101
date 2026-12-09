@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Haqqımda | Yusif Valiyev</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html"><span class="brand-mark">YV</span><span>Yusif Valiyev</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Ana səhifə</a>
+        <a class="active" href="about.html">Haqqımda</a>
+        <a href="projects.html">Layihələr</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-heading container">
+      <p class="eyebrow">Bio & bacarıqlar</p>
+      <h1>Haqqımda</h1>
+      <p>Öyrənmək, tətbiq etmək və özümü hər layihədə bir az daha inkişaf etdirmək.</p>
+    </section>
+
+    <section class="about-grid container">
+      <article class="about-story">
+        <h2>Mən kiməm?</h2>
+        <p>Salam, mən Yusif Vəliyevəm. ADA Universitetinin Kompüter Elmləri tələbəsiyəm. Texnologiyaya maraqım məntiqi məsələlərə yanaşmağı, yeni alətlər öyrənməyi və komandada layihələr üzərində işləməyi əhatə edir.</p>
+        <p>Mənim üçün yaxşı layihə yalnız düzgün işləmək deyil, həm də maraqlı idea olmaq və onu istifadəçinin qarşısına aydın şəkildə çıxarmaq deməkdir.</p>
+      </article>
+
+      <aside class="profile-mini">
+        <img src="assets/profile.svg" alt="Yusif Valiyev profil təsviri">
+        <div>
+          <strong>Yusif Valiyev</strong>
+          <span>ADA University · Computer Science</span>
+        </div>
+      </aside>
+    </section>
+
+    <section class="game-section container" aria-labelledby="game-title">
+      <div class="game-heading">
+        <div>
+          <p class="eyebrow">İnteraktiv CV</p>
+          <h2 id="game-title">Mənim bacarıq xəritəm</h2>
+        </div>
+        <div class="score">XP: <strong id="xp">0</strong></div>
+      </div>
+      <div class="skill-map" id="skill-map">
+        <button class="skill-node" data-xp="20" data-title="Komanda işi" data-detail="Layihələr zamanı rol bölüşdürməyə və ortaq hədəfə fokuslanmağa çalışıram.">
+          <span>01</span><strong>Komanda işi</strong><small>+20 XP</small>
+        </button>
+        <button class="skill-node" data-xp="20" data-title="Əqli məntiq" data-detail="Məntiqi qapılar və problemlərin mərhələlərə bölünməsi mənim ən maraqlandığım mövzulardan biridir.">
+          <span>02</span><strong>Əqli məntiq</strong><small>+20 XP</small>
+        </button>
+        <button class="skill-node" data-xp="20" data-title="Robototexnika" data-detail="Hour of Code və robot layihəsi zamanı həqiqi cihazın davranışını araşdırmaqla öyrəndim.">
+          <span>03</span><strong>Robototexnika</strong><small>+20 XP</small>
+        </button>
+        <button class="skill-node" data-xp="20" data-title="İnkişaf" data-detail="Yeni texnologiyaları öyrənmək və təcrübəmi real işlərə çevirmək mənim üçün davamlı məqsəddir.">
+          <span>04</span><strong>İnkişaf</strong><small>+20 XP</small>
+        </button>
+      </div>
+      <div class="skill-detail" id="skill-detail" aria-live="polite">
+        <span>Seçim gözləyir</span>
+        <p>Bacarıq kartlarından birini seç və məlumatı aç.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>© 2026 Yusif Valiyev</p>
+      <a href="https://github.com/vyusif085" target="_blank" rel="noopener noreferrer" aria-label="GitHub profilim">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .7a11.3 11.3 0 0 0-3.57 22c.57.1.78-.24.78-.54v-2.1c-3.18.69-3.85-1.35-3.85-1.35-.52-1.32-1.27-1.67-1.27-1.67-1.04-.71.08-.69.08-.69 1.15.08 1.75 1.18 1.75 1.18 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.24.72-1.52-2.54-.29-5.21-1.27-5.21-5.65 0-1.25.44-2.27 1.18-3.07-.12-.29-.51-1.45.11-3.03 0 0 .96-.31 3.15 1.17a10.9 10.9 0 0 1 5.74 0c2.18-1.48 3.14-1.17 3.14-1.17.63 1.58.23 2.74.12 3.03.73.8 1.17 1.82 1.17 3.07 0 4.39-2.68 5.36-5.23 5.64.41.36.77 1.06.77 2.13v3.16c0 .3.21.65.79.54A11.3 11.3 0 0 0 12 .7Z"/></svg>
+      </a>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
