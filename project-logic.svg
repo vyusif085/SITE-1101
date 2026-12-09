@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520">
-<rect width="900" height="520" fill="#171f24"/>
-<g stroke="#ef7a45" stroke-width="8" fill="none"><path d="M90 160h185c70 0 70 200 140 200h395"/><path d="M90 360h185c70 0 70-200 140-200h395"/></g>
-<g fill="#f4f1ea"><circle cx="90" cy="160" r="18"/><circle cx="90" cy="360" r="18"/></g>
-<circle cx="415" cy="260" r="78" fill="#ef7a45" stroke="#f4f1ea" stroke-width="4"/>
-<text x="415" y="275" text-anchor="middle" font-family="Arial" font-size="38" fill="#171f24">AND</text>
-<circle cx="810" cy="360" r="18" fill="#54a77a"/>
-<text x="450" y="470" text-anchor="middle" font-family="Arial" font-size="24" fill="#f4f1ea">Boolean Logic</text>
-</svg>
