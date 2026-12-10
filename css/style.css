@@ -616,21 +616,19 @@ button {
   letter-spacing: .6px;
 }
 
-.video-link-placeholder {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin: 18px 0 0;
-  font-size: 13px;
-}
-
-.video-link-placeholder span {
+.video-link {
+  display: inline-flex;
+  align-self: flex-start;
+  margin-top: 18px;
   color: var(--orange-dark);
   font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  transition: color 180ms ease;
 }
 
-.video-link-placeholder small {
-  color: var(--muted);
+.video-link:hover {
+  color: var(--ink);
 }
 
 .site-footer {
