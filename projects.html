@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Projects | Yusif Valiyev</title>
-  <link rel="stylesheet" href="css/style.css?v=20261211-10">
+  <link rel="stylesheet" href="css/style.css?v=20261211-11">
 </head>
 <body>
   <header class="site-header">
@@ -78,6 +78,33 @@
         </div>
       </article>
     </section>
+
+    <section class="line-game container" aria-labelledby="line-game-title">
+      <div class="line-game-heading">
+        <div>
+          <p class="eyebrow">Project 3 · Interactive challenge</p>
+          <h2 id="line-game-title">EV3 Line-Following Challenge</h2>
+          <p>Steer the robot along the track and reach the finish without losing the line.</p>
+        </div>
+        <div class="line-game-stats" aria-label="Game time and progress">
+          <div><span>Time</span><strong id="line-game-time">0.0s</strong></div>
+          <div><span>Track</span><strong id="line-game-progress">0%</strong></div>
+        </div>
+      </div>
+      <canvas class="line-game-canvas" id="line-game-canvas" width="720" height="440" aria-label="Robot line-following game track"></canvas>
+      <div class="line-game-controls">
+        <p id="line-game-status" role="status" aria-live="polite">Use the arrow keys or controls to steer. Press Start to begin.</p>
+        <div class="line-game-actions">
+          <div class="drive-controls" role="group" aria-label="Robot controls">
+            <button type="button" data-drive="ArrowUp" aria-label="Accelerate">↑</button>
+            <button type="button" data-drive="ArrowLeft" aria-label="Turn left">←</button>
+            <button type="button" data-drive="ArrowDown" aria-label="Brake">↓</button>
+            <button type="button" data-drive="ArrowRight" aria-label="Turn right">→</button>
+          </div>
+          <button class="button primary line-game-start" id="line-game-start" type="button">Start challenge</button>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -93,6 +120,6 @@
       </div>
     </div>
   </footer>
-  <script src="js/script.js?v=20261211-10"></script>
+  <script src="js/script.js?v=20261211-11"></script>
 </body>
 </html>

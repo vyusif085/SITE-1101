@@ -1159,6 +1159,138 @@ button {
   color: var(--white);
 }
 
+.line-game {
+  margin-bottom: 90px;
+  padding: 28px;
+  border: 1px solid var(--ink);
+  border-radius: 14px;
+  background: var(--game-bg);
+}
+
+.line-game-heading,
+.line-game-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.line-game-heading {
+  margin-bottom: 22px;
+}
+
+.line-game-heading .eyebrow {
+  margin-bottom: 8px;
+}
+
+.line-game-heading h2 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(28px, 4vw, 42px);
+  line-height: 1.1;
+}
+
+.line-game-heading p:last-child {
+  margin: 10px 0 0;
+  color: var(--muted);
+}
+
+.line-game-stats {
+  display: flex;
+  gap: 10px;
+  flex: 0 0 auto;
+}
+
+.line-game-stats div {
+  min-width: 90px;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--white);
+}
+
+.line-game-stats span,
+.line-game-stats strong {
+  display: block;
+}
+
+.line-game-stats span {
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.line-game-stats strong {
+  margin-top: 3px;
+  color: var(--orange-dark);
+  font-size: 18px;
+}
+
+.line-game-canvas {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--soft-bg);
+  touch-action: none;
+}
+
+.line-game-controls {
+  padding-top: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.line-game-controls > p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.drive-controls {
+  display: flex;
+  gap: 7px;
+}
+
+.drive-controls button {
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--white);
+  color: var(--ink);
+  font-size: 18px;
+  font-weight: 800;
+  cursor: pointer;
+  touch-action: none;
+}
+
+.drive-controls button:active {
+  border-color: var(--orange-dark);
+  background: var(--orange-dark);
+  color: var(--white);
+}
+
+.drive-controls button:focus-visible,
+.line-game-start:focus-visible {
+  outline: 3px solid var(--orange-dark);
+  outline-offset: 3px;
+}
+
+.line-game-start {
+  min-width: 170px;
+}
+
+.line-game-start:disabled {
+  cursor: wait;
+  opacity: .7;
+  transform: none;
+}
+
 .project-links {
   display: flex;
   align-items: center;
@@ -1728,11 +1860,47 @@ body {
   .directory-card h3 {
     margin-top: 22px;
   }
+
+  .line-game-heading,
+  .line-game-controls {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .line-game-stats {
+    width: 100%;
+  }
+
+  .line-game-stats div {
+    flex: 1;
+  }
 }
 
 @media (max-width: 480px) {
   .hero h1 {
     font-size: clamp(44px, 11vw, 52px);
+  }
+
+  .line-game {
+    padding: 18px;
+  }
+
+  .line-game-actions {
+    width: 100%;
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .drive-controls {
+    justify-content: space-between;
+  }
+
+  .drive-controls button {
+    flex: 1;
+  }
+
+  .line-game-start {
+    width: 100%;
   }
 }
 
