@@ -1164,6 +1164,25 @@ button {
   margin-top: 0;
 }
 
+.project-links .video-link {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+  border: 1px solid var(--orange-dark);
+  border-radius: 999px;
+  color: var(--orange-dark);
+  text-decoration: none;
+  transition: background 180ms ease, color 180ms ease, transform 180ms ease;
+}
+
+.project-links .video-link:hover {
+  transform: translateY(-2px);
+  background: var(--orange-dark);
+  color: var(--white);
+}
+
 
 .site-footer {
   border-top: 1px solid var(--line);
