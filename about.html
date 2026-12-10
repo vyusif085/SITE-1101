@@ -16,28 +16,37 @@
         <a class="active" href="about.html">About</a>
         <a href="projects.html">Projects</a>
       </div>
+      <button class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8 8.7 8.7 0 1 0 20.2 15.4Z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        <span class="theme-label">Dark mode</span>
+      </button>
     </nav>
   </header>
+
   <main>
     <section class="page-heading container">
-      <p class="eyebrow">Background & skills</p>
+      <p class="eyebrow">Bio & skills</p>
       <h1>About me</h1>
-      <p>I learn by trying things, putting them into practice, and improving with each project.</p>
+      <p>Learning, putting ideas into practice, and growing with every project.</p>
     </section>
+
     <section class="about-grid container">
       <article class="about-story">
-        <h2>A little about me</h2>
-        <p>I'm Yusif Valiyev, a Computer Science student at ADA University. I'm drawn to logical problem-solving, learning new tools, and working with others on practical projects.</p>
-        <p>To me, a good project should work well, solve a real problem, and be clear to the people using it.</p>
+        <h2>Who am I?</h2>
+        <p>Hi, I'm Yusif Valiyev, a Computer Science student at ADA University. I'm interested in technology, solving logic problems, learning new tools, and collaborating on team projects.</p>
+        <p>To me, a good project is not only about working well; it should also be an interesting idea presented clearly to the people who use it.</p>
       </article>
+
       <aside class="profile-mini">
-        <img src="assets/profile.jpg" alt="Yusif Valiyev at the 2026 graduation celebration">
+        <img src="assets/profile.jpg" alt="Yusif Valiyev">
         <div>
           <strong>Yusif Valiyev</strong>
           <span>ADA University · Computer Science</span>
         </div>
       </aside>
     </section>
+
     <section class="game-section container" aria-labelledby="game-title">
       <div class="game-heading">
         <div>
@@ -47,30 +56,31 @@
         <div class="score">XP: <strong id="xp">0</strong></div>
       </div>
       <div class="skill-map" id="skill-map">
-        <button class="skill-node" data-xp="20" data-title="Teamwork" data-detail="I try to share responsibilities clearly and keep the team focused on a common goal.">
+        <button class="skill-node" data-xp="20" data-title="Teamwork" data-detail="I work to share responsibilities and stay focused on a common goal during projects.">
           <span>01</span><strong>Teamwork</strong><small>+20 XP</small>
         </button>
-        <button class="skill-node" data-xp="20" data-title="Logical thinking" data-detail="Logic gates and breaking problems into smaller steps are among the topics I enjoy exploring.">
-          <span>02</span><strong>Logical thinking</strong><small>+20 XP</small>
+        <button class="skill-node" data-xp="20" data-title="Logical Thinking" data-detail="Logic gates and breaking problems into smaller steps are among the topics I enjoy exploring.">
+          <span>02</span><strong>Logical Thinking</strong><small>+20 XP</small>
         </button>
-        <button class="skill-node" data-xp="20" data-title="Robotics" data-detail="The Hour of Code and robotics projects let me learn by seeing how technology behaves in practice.">
+        <button class="skill-node" data-xp="20" data-title="Robotics" data-detail="I learned by exploring how real devices behave during the Hour of Code and robotics projects.">
           <span>03</span><strong>Robotics</strong><small>+20 XP</small>
         </button>
-        <button class="skill-node" data-xp="20" data-title="Growth" data-detail="I want to keep learning new technologies and turn what I learn into practical work.">
+        <button class="skill-node" data-xp="20" data-title="Growth" data-detail="Learning new technologies and turning what I learn into practical work is an ongoing goal.">
           <span>04</span><strong>Growth</strong><small>+20 XP</small>
         </button>
       </div>
       <div class="skill-detail" id="skill-detail" aria-live="polite">
-        <span>Choose a skill</span>
-        <p>Select a skill card to discover more.</p>
+        <span>Select a skill</span>
+        <p>Choose a skill card to learn more.</p>
       </div>
     </section>
   </main>
+
   <footer class="site-footer">
     <div class="container footer-content">
       <p>© 2026 Yusif Valiyev</p>
       <a href="https://github.com/vyusif085" target="_blank" rel="noopener noreferrer" aria-label="My GitHub profile">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .7a11.3 11.3 0 0 0-3.57 22c.57.1.78-.24.78-.54v-2.1c-3.18.69-3.85-1.35-3.85-1.35-.52-1.32-1.27-1.67-1.27-1.67-1.04-.71.08-.69.08-.69 1.15.08 1.75 1.18 1.75 1.18 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.24.72-1.52-2.54-.29-5.21-1.27-5.21-5.65 0-1.25.44-1.45 1.18-3.07 0 0 .96-.31 3.15 1.17a10.9 10.9 0 0 1 5.74 0c2.18-1.48 3.14-1.17 3.14-1.17.63 1.58.23 2.74.12 3.03.73.8 1.17 1.82 1.17 3.07 0 4.39-2.68 5.36-5.23 5.64.41.36.77 1.06.77 2.13v3.16c0 .3.21.65.79.54A11.3 11.3 0 0 0 12 .7Z"/></svg>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .7a11.3 11.3 0 0 0-3.57 22c.57.1.78-.24.78-.54v-2.1c-3.18.69-3.85-1.35-3.85-1.35-.52-1.32-1.27-1.67-1.27-1.67-1.04-.71.08-.69.08-.69 1.15.08 1.75 1.18 1.75 1.18 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.24.72-1.52-2.54-.29-5.21-1.27-5.21-5.65 0-1.25.44-2.27 1.18-3.07-.12-.29-.51-1.45.11-3.03 0 0 .96-.31 3.15 1.17a10.9 10.9 0 0 1 5.74 0c2.18-1.48 3.14-1.17 3.14-1.17.63 1.58.23 2.74.12 3.03.73.8 1.17 1.82 1.17 3.07 0 4.39-2.68 5.36-5.23 5.64.41.36.77 1.06.77 2.13v3.16c0 .3.21.65.79.54A11.3 11.3 0 0 0 12 .7Z"/></svg>
       </a>
     </div>
   </footer>
