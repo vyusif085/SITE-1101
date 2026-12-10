@@ -616,6 +616,23 @@ button {
   letter-spacing: .6px;
 }
 
+.video-link-placeholder {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 18px 0 0;
+  font-size: 13px;
+}
+
+.video-link-placeholder span {
+  color: var(--orange-dark);
+  font-weight: 800;
+}
+
+.video-link-placeholder small {
+  color: var(--muted);
+}
+
 .site-footer {
   border-top: 1px solid var(--line);
 }
