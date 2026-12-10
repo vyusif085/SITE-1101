@@ -91,38 +91,32 @@ button {
 }
 
 .nav-links {
-  display: none;
-  position: absolute;
-  top: 82px;
-  right: max(20px, calc((100% - 1120px) / 2));
-  width: 220px;
-  grid-template-columns: 1fr;
-  gap: 0;
-  padding: 10px;
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  background: var(--paper);
-  box-shadow: var(--nav-shadow);
+  display: flex;
+  gap: 34px;
 }
 
 .nav-links a {
   display: block;
-  padding: 12px 14px;
   color: var(--muted);
   font-size: 14px;
   font-weight: 700;
   position: relative;
-  border-radius: 8px;
 }
 
 .nav-links a::after {
-  display: none;
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 100%;
+  bottom: -8px;
+  height: 2px;
+  background: var(--orange);
+  transition: 180ms ease;
 }
 
 .nav-links a:hover,
 .nav-links a.active {
   color: var(--ink);
-  background: var(--hover-bg);
 }
 
 .theme-toggle {
@@ -178,40 +172,7 @@ button {
 }
 
 .nav-toggle {
-  width: 42px;
-  height: 42px;
-  display: grid;
-  place-content: center;
-  gap: 5px;
-  margin-left: auto;
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  background: var(--white);
-  cursor: pointer;
-}
-
-.nav-toggle span {
-  width: 18px;
-  height: 2px;
-  display: block;
-  background: var(--ink);
-  transition: transform 180ms ease, opacity 180ms ease;
-}
-
-.nav-toggle[aria-expanded="true"] span:nth-child(1) {
-  transform: translateY(7px) rotate(45deg);
-}
-
-.nav-toggle[aria-expanded="true"] span:nth-child(2) {
-  opacity: 0;
-}
-
-.nav-toggle[aria-expanded="true"] span:nth-child(3) {
-  transform: translateY(-7px) rotate(-45deg);
-}
-
-.nav-links.open {
-  display: grid;
+  display: none;
 }
 
 .hero {
@@ -1222,13 +1183,11 @@ button {
     display: none;
     position: absolute;
     top: 69px;
-    left: auto;
-    right: 16px;
-    width: min(220px, calc(100% - 32px));
+    left: 0;
+    right: 0;
     background: var(--paper);
-    border: 1px solid var(--line);
-    border-radius: 14px;
-    padding: 10px;
+    border-bottom: 1px solid var(--line);
+    padding: 20px 16px;
   }
 
   .theme-toggle {
