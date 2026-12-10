@@ -524,6 +524,39 @@ button {
   line-height: 1;
 }
 
+.portfolio-game {
+  margin-bottom: 70px;
+  min-height: 190px;
+  padding: 30px 34px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  border: 1px solid var(--ink);
+  border-radius: 14px;
+  background: var(--game-bg);
+}
+
+.portfolio-game .eyebrow {
+  margin-bottom: 8px;
+}
+
+.portfolio-game h2 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(28px, 4vw, 42px);
+  line-height: 1.1;
+}
+
+.portfolio-game p:last-child {
+  margin: 10px 0 0;
+  color: var(--muted);
+}
+
+.portfolio-game .button {
+  flex: 0 0 170px;
+}
+
 .achievement-card small {
   position: absolute;
   right: 18px;
@@ -561,6 +594,15 @@ button {
   }
 
   .education-heading strong {
+    width: 100%;
+  }
+
+  .portfolio-game {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .portfolio-game .button {
     width: 100%;
   }
 }
