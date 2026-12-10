@@ -525,6 +525,294 @@ button {
   color: var(--muted);
 }
 
+.circuit-game {
+  margin-bottom: 90px;
+  border: 1px solid var(--ink);
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--game-bg);
+}
+
+.circuit-heading {
+  padding: 30px 34px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  border-bottom: 1px solid var(--ink);
+}
+
+.circuit-heading h2 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: clamp(28px, 4vw, 40px);
+  line-height: 1.15;
+}
+
+.circuit-heading .eyebrow {
+  margin-bottom: 8px;
+}
+
+.circuit-intro {
+  max-width: 650px;
+  margin: 10px 0 0;
+  color: var(--muted);
+}
+
+.circuit-stats {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 10px;
+}
+
+.circuit-stats div {
+  min-width: 92px;
+  padding: 10px 14px;
+  border: 1px solid var(--ink);
+  background: var(--white);
+}
+
+.circuit-stats span,
+.circuit-stats strong {
+  display: block;
+}
+
+.circuit-stats span {
+  color: var(--muted);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.circuit-stats strong {
+  color: var(--orange-dark);
+  font-size: 20px;
+}
+
+.circuit-layout {
+  display: grid;
+  grid-template-columns: minmax(220px, .72fr) minmax(0, 1.28fr);
+}
+
+.rover-panel {
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.mission-tag,
+.console-label {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+
+.mission-tag {
+  color: var(--orange);
+}
+
+.rover-visual {
+  width: 140px;
+  margin: 18px auto 4px;
+  color: var(--paper);
+  animation: rover-float 3s ease-in-out infinite;
+}
+
+.rover-visual svg {
+  display: block;
+  width: 100%;
+}
+
+.rover-name {
+  margin: 0;
+  color: var(--orange);
+  font-family: Georgia, serif;
+  font-size: 22px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.rover-copy {
+  min-height: 54px;
+  margin: 8px 0 24px;
+  color: var(--paper);
+  opacity: .8;
+  font-size: 13px;
+  text-align: center;
+}
+
+.mission-progress > div,
+.console-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.mission-progress > div {
+  margin-bottom: 8px;
+  color: var(--paper);
+  font-size: 11px;
+}
+
+.mission-progress progress {
+  display: block;
+  width: 100%;
+  height: 7px;
+  border: 0;
+  border-radius: 99px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, .18);
+  accent-color: var(--orange);
+}
+
+.mission-progress progress::-webkit-progress-bar {
+  border-radius: 99px;
+  background: rgba(255, 255, 255, .18);
+}
+
+.mission-progress progress::-webkit-progress-value {
+  border-radius: 99px;
+  background: var(--orange);
+  transition: width 350ms ease;
+}
+
+.mission-progress progress::-moz-progress-bar {
+  border-radius: 99px;
+  background: var(--orange);
+}
+
+.logic-console {
+  min-width: 0;
+  padding: 28px 32px;
+}
+
+.console-label {
+  color: var(--orange-dark);
+}
+
+.console-label span:last-child {
+  color: var(--muted);
+  font-weight: 600;
+  letter-spacing: .5px;
+}
+
+.console-prompt {
+  margin: 17px 0 12px;
+  font-family: Georgia, serif;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.truth-table-wrap {
+  overflow-x: auto;
+}
+
+.truth-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--white);
+  text-align: center;
+}
+
+.truth-table th,
+.truth-table td {
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  font-size: 13px;
+}
+
+.truth-table thead th {
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: .8px;
+  text-transform: uppercase;
+}
+
+.output-signal {
+  display: inline-grid;
+  width: 26px;
+  height: 26px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--soft-bg);
+  color: var(--muted);
+  font-weight: 800;
+}
+
+.output-signal.signal-on {
+  background: var(--orange);
+  color: var(--ink);
+  box-shadow: 0 0 14px rgba(239, 122, 69, .35);
+}
+
+.gate-options {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.gate-choice {
+  min-height: 46px;
+  border: 1px solid var(--ink);
+  background: var(--white);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background 160ms ease, transform 160ms ease;
+}
+
+.gate-choice:enabled:hover {
+  transform: translateY(-2px);
+  background: var(--orange);
+}
+
+.gate-choice:focus-visible,
+.circuit-start:focus-visible {
+  outline: 3px solid var(--orange-dark);
+  outline-offset: 3px;
+}
+
+.gate-choice:disabled {
+  cursor: not-allowed;
+  opacity: .68;
+}
+
+.circuit-feedback {
+  min-height: 44px;
+  margin: 14px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.circuit-start {
+  min-width: 180px;
+  background: var(--orange);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.circuit-start:disabled {
+  cursor: wait;
+  opacity: .7;
+  transform: none;
+}
+
+@keyframes rover-float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -752,6 +1040,51 @@ button {
     gap: 38px;
   }
 
+  .circuit-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .circuit-stats {
+    width: 100%;
+  }
+
+  .circuit-stats div {
+    flex: 1;
+  }
+
+  .circuit-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .rover-panel {
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    gap: 4px 20px;
+  }
+
+  .mission-tag,
+  .mission-progress {
+    grid-column: 1 / -1;
+  }
+
+  .rover-visual {
+    grid-row: 2 / span 2;
+    width: 100px;
+    margin: 0;
+    align-self: center;
+  }
+
+  .rover-name,
+  .rover-copy {
+    text-align: left;
+  }
+
+  .rover-copy {
+    min-height: 0;
+    margin: 0 0 10px;
+  }
+
   .profile-mini {
     max-width: 300px;
   }
@@ -820,6 +1153,43 @@ button {
 
   .game-heading h2 {
     font-size: 24px;
+  }
+
+  .circuit-heading,
+  .logic-console {
+    padding: 22px;
+  }
+
+  .circuit-heading h2 {
+    font-size: 28px;
+  }
+
+  .rover-panel {
+    display: flex;
+  }
+
+  .rover-visual {
+    width: 120px;
+    margin: 12px auto 4px;
+  }
+
+  .rover-name,
+  .rover-copy {
+    text-align: center;
+  }
+
+  .rover-copy {
+    margin: 8px 0 20px;
+  }
+
+  .console-label {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  .gate-options {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 

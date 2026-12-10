@@ -4,12 +4,14 @@ A static personal portfolio website built for the SITE 1101 individual project.
 
 ## Pages
 - `index.html` - Home page
-- `about.html` - Background and interactive skills map
+- `about.html` - Background, interactive skills map, and Circuit Rescue bonus game
 - `projects.html` - Project 1, Hour of Code, and Robotics
+
+Circuit Rescue is a four-round logic-gate game. Match each truth table to AND, OR, XOR, or NAND; wrong answers cost energy, while correct answers build your score streak.
 
 ## Project structure
 - `css/` - Shared responsive styles
-- `js/` - Navigation and interactive gamified resume behavior
+- `js/` - Navigation, theme controls, skills map, and game behavior
 - `assets/` - Profile and project artwork
 
 ## Run locally
