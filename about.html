@@ -15,6 +15,7 @@
         <a href="index.html">Home</a>
         <a class="active" href="about.html">About</a>
         <a href="projects.html">Projects</a>
+        <a href="more.html">More</a>
       </div>
       <button class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
         <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8 8.7 8.7 0 1 0 20.2 15.4Z"/></svg>
@@ -72,65 +73,6 @@
       <div class="skill-detail" id="skill-detail" aria-live="polite">
         <span>Select a skill</span>
         <p>Choose a skill card to learn more.</p>
-      </div>
-    </section>
-
-    <section class="circuit-game container" aria-labelledby="circuit-title">
-      <div class="circuit-heading">
-        <div>
-          <p class="eyebrow">Bonus arcade · Logic gates</p>
-          <h2 id="circuit-title">Signal Lost: Circuit Rescue</h2>
-          <p class="circuit-intro">A rover is stranded in a signal storm. Read each four-row truth table, identify the gate, and guide it home before its energy runs out.</p>
-        </div>
-        <div class="circuit-stats" aria-label="Mission score and energy">
-          <div><span>Score</span><strong id="circuit-score">0</strong></div>
-          <div><span>Energy</span><strong id="circuit-energy">3 / 3</strong></div>
-        </div>
-      </div>
-
-      <div class="circuit-layout">
-        <aside class="rover-panel">
-          <span class="mission-tag">Mission 04 · Deep space</span>
-          <div class="rover-visual" aria-hidden="true">
-            <svg viewBox="0 0 120 120">
-              <circle cx="60" cy="60" r="52" fill="none" stroke="currentColor" stroke-opacity=".22"/>
-              <path d="M18 60h20m44 0h20M60 18v18m0 48v18" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/>
-              <path d="M44 69h32l-4-24H48l-4 24Zm5 0-5 12m27-12 5 12M53 45V35h14v10" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
-              <circle cx="53" cy="56" r="3" fill="currentColor"/>
-              <circle cx="67" cy="56" r="3" fill="currentColor"/>
-              <path d="M56 64h8" stroke="currentColor" stroke-linecap="round" stroke-width="2"/>
-              <circle cx="60" cy="60" r="4" fill="var(--orange)"/>
-            </svg>
-          </div>
-          <p class="rover-name">Rover YV-01</p>
-          <p class="rover-copy" id="mission-status" aria-live="polite">Mission standby. Launch when you're ready to decode the signal.</p>
-          <div class="mission-progress">
-            <div><span>Rescue progress</span><span id="circuit-round">Ready</span></div>
-            <progress id="circuit-progress" max="4" value="0" aria-label="Mission progress"></progress>
-          </div>
-        </aside>
-
-        <div class="logic-console">
-          <div class="console-label">
-            <span>Incoming transmission</span>
-            <span>Decode all 4 rows</span>
-          </div>
-          <p class="console-prompt">Which gate matches? The NOT gate uses input A only.</p>
-          <div class="truth-table-wrap">
-            <table class="truth-table" aria-label="Logic gate truth table puzzle">
-              <thead><tr><th scope="col">Input A</th><th scope="col">Input B</th><th scope="col">Output</th></tr></thead>
-              <tbody id="truth-rows"></tbody>
-            </table>
-          </div>
-          <div class="gate-options" role="group" aria-label="Choose the logic gate">
-            <button type="button" class="gate-choice" data-gate="AND" disabled>AND</button>
-            <button type="button" class="gate-choice" data-gate="OR" disabled>OR</button>
-            <button type="button" class="gate-choice" data-gate="XOR" disabled>XOR</button>
-            <button type="button" class="gate-choice" data-gate="NOT" disabled>NOT</button>
-          </div>
-          <p class="circuit-feedback" id="circuit-feedback" role="status" aria-live="polite">Start the mission to receive your first signal.</p>
-          <button type="button" class="button primary circuit-start" id="circuit-start">Start the rescue</button>
-        </div>
       </div>
     </section>
   </main>

@@ -4,8 +4,9 @@ A static personal portfolio website built for the SITE 1101 individual project.
 
 ## Pages
 - `index.html` - Home page
-- `about.html` - Background, interactive skills map, and Circuit Rescue bonus game
+- `about.html` - Background and interactive skills map
 - `projects.html` - Project 1, Hour of Code, and Robotics
+- `more.html` - Circuit Rescue bonus game
 
 Circuit Rescue is a four-round logic-gate game. Match each truth table to AND, OR, XOR, or NOT; the NOT gate depends only on input A. Wrong answers cost energy, while correct answers build your score streak.
 
