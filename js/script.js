@@ -401,9 +401,13 @@ if (circuitGame) {
     lastFrame = timestamp;
     const steering = Number(keys.has("ArrowRight")) - Number(keys.has("ArrowLeft"));
     robot.angle += steering * 2.8 * delta;
-    robot.speed += (keys.has("ArrowUp") ? 50 : 0) * delta;
-    robot.speed -= (keys.has("ArrowDown") ? 100 : 12) * delta;
-    robot.speed = Math.max(65, Math.min(robot.speed, 125));
+    if (keys.has("ArrowUp")) {
+      robot.speed = Math.min(robot.speed + 50 * delta, 125);
+    } else if (keys.has("ArrowDown")) {
+      robot.speed = Math.max(robot.speed - 100 * delta, 0);
+    } else {
+      robot.speed += (85 - robot.speed) * Math.min(2 * delta, 1);
+    }
     robot.x += Math.cos(robot.angle) * robot.speed * delta;
     robot.y += Math.sin(robot.angle) * robot.speed * delta;
 
