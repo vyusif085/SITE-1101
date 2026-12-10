@@ -1116,6 +1116,14 @@ button {
   margin: 0 0 12px;
 }
 
+.ev3-mark {
+  display: inline-block;
+  white-space: nowrap;
+  vertical-align: baseline;
+  font-size: inherit;
+  line-height: inherit;
+}
+
 .project-copy p {
   color: var(--muted);
   font-size: 14px;
