@@ -1152,6 +1152,31 @@ button {
   color: var(--ink);
 }
 
+.project-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.project-links .video-link {
+  margin-top: 0;
+}
+
+.game-link {
+  color: var(--ink);
+  border: 1px solid var(--ink);
+  border-radius: 999px;
+  padding: 8px 12px;
+  text-decoration: none;
+}
+
+.game-link:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+
 .site-footer {
   border-top: 1px solid var(--line);
 }
