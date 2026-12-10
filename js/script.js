@@ -101,9 +101,9 @@ if (circuitGame) {
         output: (a, b) => a !== b,
         explanation: "XOR turns on when the two inputs are different."
       },
-      NAND: {
-        output: (a, b) => !(a && b),
-        explanation: "NAND is the inverse of AND."
+      NOT: {
+        output: (a) => !a,
+        explanation: "NOT flips input A; input B does not affect its output."
       }
     };
 

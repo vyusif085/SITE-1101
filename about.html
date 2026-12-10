@@ -115,7 +115,7 @@
             <span>Incoming transmission</span>
             <span>Decode all 4 rows</span>
           </div>
-          <p class="console-prompt">Which logic gate produced these outputs?</p>
+          <p class="console-prompt">Which gate matches? The NOT gate uses input A only.</p>
           <div class="truth-table-wrap">
             <table class="truth-table" aria-label="Logic gate truth table puzzle">
               <thead><tr><th scope="col">Input A</th><th scope="col">Input B</th><th scope="col">Output</th></tr></thead>
@@ -126,7 +126,7 @@
             <button type="button" class="gate-choice" data-gate="AND" disabled>AND</button>
             <button type="button" class="gate-choice" data-gate="OR" disabled>OR</button>
             <button type="button" class="gate-choice" data-gate="XOR" disabled>XOR</button>
-            <button type="button" class="gate-choice" data-gate="NAND" disabled>NAND</button>
+            <button type="button" class="gate-choice" data-gate="NOT" disabled>NOT</button>
           </div>
           <p class="circuit-feedback" id="circuit-feedback" role="status" aria-live="polite">Start the mission to receive your first signal.</p>
           <button type="button" class="button primary circuit-start" id="circuit-start">Start the rescue</button>
@@ -143,6 +143,6 @@
       </a>
     </div>
   </footer>
-  <script src="js/script.js?v=20261210-1"></script>
+  <script src="js/script.js?v=20261210-2"></script>
 </body>
 </html>
