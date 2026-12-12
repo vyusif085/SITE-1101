@@ -1,6 +1,32 @@
 const navToggle = document.querySelector(".nav-toggle");
 const navLinks = document.querySelector(".nav-links");
 
+document.documentElement.classList.add("js-ready");
+
+const revealTargets = document.querySelectorAll(
+  ".profile-card, .directory-card, .page-heading, .education-section, .achievements-section, .game-section, .project-card, .projects-section, .portfolio-game, .circuit-game, .mission-panel"
+);
+
+revealTargets.forEach((target, index) => {
+  target.classList.add("js-reveal");
+  target.style.setProperty("--reveal-delay", `${Math.min(index % 4, 3) * 70}ms`);
+});
+
+if ("IntersectionObserver" in window) {
+  const revealObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: "0px 0px -40px" });
+
+  revealTargets.forEach((target) => revealObserver.observe(target));
+} else {
+  revealTargets.forEach((target) => target.classList.add("is-visible"));
+}
+
 if (navToggle && navLinks) {
   navToggle.addEventListener("click", () => {
     const open = navLinks.classList.toggle("open");
