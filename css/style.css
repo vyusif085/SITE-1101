@@ -365,8 +365,8 @@ button {
 }
 
 .page-heading h1 {
-  color: var(--orange-dark);
-  font-family: Georgia, "Times New Roman", serif;
+  color: var(--orange-dark) !important;
+  font-family: Georgia, "Times New Roman", serif !important;
   font-size: clamp(48px, 7vw, 82px);
   margin-bottom: 18px;
   letter-spacing: -2px;
