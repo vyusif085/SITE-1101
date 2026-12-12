@@ -4,12 +4,12 @@ const navLinks = document.querySelector(".nav-links");
 document.documentElement.classList.add("js-ready");
 
 const revealTargets = document.querySelectorAll(
-  ".profile-card, .directory-card, .page-heading, .education-section, .achievements-section, .game-section, .project-card, .projects-section, .portfolio-game, .circuit-game, .mission-panel"
+  ".profile-card, .directory-card, .page-heading, .education-section, .education-item, .achievements-section, .achievement-card, .game-section, .skill-node, .project-card, .projects-section, .portfolio-game, .circuit-game, .mission-panel"
 );
 
 revealTargets.forEach((target, index) => {
   target.classList.add("js-reveal");
-  target.style.setProperty("--reveal-delay", `${Math.min(index % 4, 3) * 70}ms`);
+  target.style.setProperty("--reveal-delay", `${Math.min(index % 4, 3) * 110}ms`);
 });
 
 if ("IntersectionObserver" in window) {
